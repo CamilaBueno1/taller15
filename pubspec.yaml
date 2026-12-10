@@ -1,0 +1,18 @@
+name: flutter_application_1
+description: Agenda de fútbol CANCHA.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.8.0
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  dio: ^5.10.0
+  flutter_svg: ^2.5.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
